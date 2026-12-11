@@ -46,3 +46,4 @@ build/
 .venv-build-*/
 build-*.log
 .kopia_przed_*/
+!wyniki/legacy/**
